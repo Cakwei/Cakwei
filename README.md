@@ -9,7 +9,7 @@
   <a href="https://www.linkedin.com/in/charlee-tan-1833902b6/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Charlee%20Tan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://s3-ui.cakwei.dev/portfolio/[2026]%20Charlee's%20Resume.pdf" target="_blank">
+  <a href="https://s3.cakwei.dev/portfolio/[2026]%20Charlee's%20Resume.pdf" target="_blank">
     <img src="https://img.shields.io/badge/Resume-CV-6366f1?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume / CV" />
   </a>
   <a href="https://www.credly.com/users/charlee-tan" target="_blank">
