@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 44" width="100%" height="44" shape-rendering="crispEdges">
+  <style>
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.2; }
+    }
+    .blink { animation: blink 1.6s steps(1, end) infinite; }
+    .mono {
+      font-family: ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace;
+    }
+  </style>
+
+  <!-- Stepped pixel border -->
+  <rect x="4" y="0" width="792" height="44" fill="#30363d" />
+  <rect x="0" y="4" width="800" height="36" fill="#30363d" />
+  <rect x="4" y="4" width="792" height="36" fill="#161b22" />
+
+  <!-- Left pixel accents -->
+  <rect x="16" y="19" width="6" height="6" fill="#22c55e" class="blink" />
+  <rect x="28" y="19" width="6" height="6" fill="#38bdf8" />
+  <rect x="40" y="19" width="6" height="6" fill="#fbbf24" />
+
+  <!-- Centered retro footer text -->
+  <text x="400" y="26" text-anchor="middle" fill="#38bdf8" class="mono" font-size="13" font-weight="700" letter-spacing="3">CAKWEI.DEV</text>
+
+  <!-- Right pixel accents -->
+  <rect x="754" y="19" width="6" height="6" fill="#fbbf24" />
+  <rect x="766" y="19" width="6" height="6" fill="#38bdf8" />
+  <rect x="778" y="19" width="6" height="6" fill="#22c55e" class="blink" />
+</svg>
