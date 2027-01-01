@@ -1,6 +1,6 @@
 <!-- Pixel Studio Hero Banner -->
 <div align="center">
-  <img src="./assets/pixel-banner.png" width="100%" alt="CAKWEI.DEV - Charlee Tan Pixel Studio Banner" />
+  <img src="./assets/pixel-banner.svg" width="100%" alt="CAKWEI.DEV - Charlee Tan Pixel Studio Banner" />
 </div>
 
 <p align="center">

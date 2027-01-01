@@ -1,4 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 6" width="100%" height="6" shape-rendering="crispEdges">
+  <style>
+    @keyframes glide {
+      0% { transform: translateX(-24px); opacity: 0; }
+      10% { opacity: 0.9; }
+      90% { opacity: 0.9; }
+      100% { transform: translateX(808px); opacity: 0; }
+    }
+    @keyframes centerBlink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.35; }
+    }
+    .spark { animation: glide 4.5s steps(40, end) infinite; }
+    .center-px { animation: centerBlink 2s steps(1, end) infinite; }
+  </style>
+
   <!-- Subtle pixel-dashed row separator -->
   <rect x="0" y="2" width="12" height="2" fill="#30363d" />
   <rect x="20" y="2" width="12" height="2" fill="#30363d" />
@@ -20,7 +35,7 @@
   <rect x="340" y="2" width="12" height="2" fill="#30363d" />
   <rect x="360" y="2" width="12" height="2" fill="#30363d" />
   <rect x="380" y="2" width="12" height="2" fill="#38bdf8" opacity="0.55" />
-  <rect x="398" y="2" width="4" height="2" fill="#fbbf24" opacity="0.8" />
+  <rect class="center-px" x="398" y="2" width="4" height="2" fill="#fbbf24" />
   <rect x="408" y="2" width="12" height="2" fill="#38bdf8" opacity="0.55" />
   <rect x="428" y="2" width="12" height="2" fill="#30363d" />
   <rect x="448" y="2" width="12" height="2" fill="#30363d" />
@@ -41,4 +56,7 @@
   <rect x="748" y="2" width="12" height="2" fill="#30363d" />
   <rect x="768" y="2" width="12" height="2" fill="#30363d" />
   <rect x="788" y="2" width="12" height="2" fill="#30363d" />
+
+  <!-- Travelling pixel spark -->
+  <rect class="spark" x="0" y="2" width="12" height="2" fill="#38bdf8" />
 </svg>
